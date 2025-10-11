@@ -4,6 +4,7 @@
 ![Last Commit](https://img.shields.io/github/last-commit/Satya-dvv/webapp-vapt-guide)
 ![Issues](https://img.shields.io/github/issues/Satya-dvv/webapp-vapt-guide)
 ![GitHub Stars](https://img.shields.io/github/stars/Satya-dvv/webapp-vapt-guide?style=social)
+[![Documentation](https://img.shields.io/badge/docs-GitHub%20Pages-blue)](https://satya-dvv.github.io/webapp-vapt-guide/)
 
 > **Created by Satya-dvv** — A curated learning resource for web application security testing (ethical use only)
 
@@ -12,6 +13,8 @@
 Welcome to the **Web Application VAPT (Vulnerability Assessment and Penetration Testing) Guide**! This repository is a comprehensive, production-ready resource designed for security enthusiasts, ethical hackers, and professionals looking to master web application security testing.
 
 Whether you're a beginner taking your first steps into cybersecurity, a professional honing your skills, or someone making a career change into infosec, this guide provides structured, hands-on learning paths with real-world examples.
+
+**📚 [View Full Documentation Site →](https://satya-dvv.github.io/webapp-vapt-guide/)**
 
 ### 🎯 What Makes This Different?
 
@@ -33,6 +36,7 @@ Whether you're a beginner taking your first steps into cybersecurity, a professi
 ## 📚 Table of Contents
 
 ### Core Documentation
+
 - [Getting Started](getting-started.md) - Setup your lab environment
 - [Learning Path](learning-path.md) - Structured 2-week study plan
 - [Contributing Guidelines](CONTRIBUTING.md) - How to contribute
@@ -47,7 +51,7 @@ Each module contains detailed explanations, Burp Suite examples, payloads, repro
 1. **[XSS (Cross-Site Scripting)](modules/xss/)** - Reflected, Stored, DOM-based
 2. **[SQL Injection](modules/sqli/)** - Classic, Blind, Error-based, Time-based
 3. **[CSRF (Cross-Site Request Forgery)](modules/csrf/)** - Token bypass, SameSite issues
-4. **[IDOR (Insecure Direct Object Reference)](modules/id_or/)** - BOLA, authorization flaws
+4. **[IDOR (Insecure Direct Object Reference)](modules/idor/)** - BOLA, authorization flaws
 5. **[Authentication Bypass](modules/auth-bypass/)** - Brute force, session issues
 6. **[File Upload Vulnerabilities](modules/file-upload/)** - RCE via uploads
 7. **[SSRF (Server-Side Request Forgery)](modules/ssrf/)** - Internal network exploitation
@@ -99,7 +103,6 @@ Each module contains detailed explanations, Burp Suite examples, payloads, repro
    ```bash
    # Start OWASP Juice Shop
    docker run -p 3000:3000 bkimminich/juice-shop
-   
    # Or DVWA
    docker run -p 80:80 vulnerables/web-dvwa
    ```
@@ -135,6 +138,7 @@ This repository is for **educational purposes only**. All techniques, tools, and
 - ❌ **Never for malicious purposes or personal gain**
 
 **Unauthorized access to computer systems is illegal.** Violating this can result in criminal prosecution under laws like:
+
 - Computer Fraud and Abuse Act (CFAA) - United States
 - Computer Misuse Act - United Kingdom
 - Similar legislation in other countries
@@ -171,6 +175,7 @@ Please read our [Contributing Guidelines](CONTRIBUTING.md) and follow our [Code 
 ## 🌟 Show Your Support
 
 If you find this repository helpful:
+
 - ⭐ Star this repository
 - 🔄 Share it with others learning security
 - 🐛 Report bugs or suggest improvements
@@ -201,4 +206,6 @@ Free to use for educational and commercial purposes with attribution.
 
 Happy ethical hacking! 🔐
 
-*Last updated: October 2025*
+---
+
+Last updated: October 2025
