@@ -1,5 +1,4 @@
 # 🔐 Web Application VAPT Guide
-
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 ![Last Commit](https://img.shields.io/github/last-commit/Satya-dvv/webapp-vapt-guide)
 ![Issues](https://img.shields.io/github/issues/Satya-dvv/webapp-vapt-guide)
@@ -51,93 +50,99 @@ Each module contains detailed explanations, Burp Suite examples, payloads, repro
 1. **[XSS (Cross-Site Scripting)](modules/xss/)** - Reflected, Stored, DOM-based
 2. **[SQL Injection](modules/sqli/)** - Classic, Blind, Error-based, Time-based
 3. **[CSRF (Cross-Site Request Forgery)](modules/csrf/)** - Token bypass, SameSite issues
-4. **[IDOR (Insecure Direct Object Reference)](modules/idor/)** - BOLA, authorization flaws
-5. **[Authentication Bypass](modules/auth-bypass/)** - Brute force, session issues
-6. **[File Upload Vulnerabilities](modules/file-upload/)** - RCE via uploads
-7. **[SSRF (Server-Side Request Forgery)](modules/ssrf/)** - Internal network exploitation
-8. **[Command Injection](modules/rce-command-injection/)** - OS command execution
-9. **[Insecure Deserialization](modules/insecure-deserialization/)** - Object injection
-10. **[Security Misconfiguration](modules/security-misconfig/)** - Common misconfigurations
-11. **[Sensitive Data Exposure](modules/sensitive-data-exposure/)** - Crypto failures
-12. **[Business Logic Flaws](modules/business-logic-flaws/)** - Application-specific issues
+4. **[IDOR (Insecure Direct Object Reference)](modules/idor/)** - Access control flaws
+5. **[Authentication Flaws](modules/auth/)** - Session management, password issues
+6. **[XXE (XML External Entity)](modules/xxe/)** - XML injection vulnerabilities
+7. **[SSRF (Server-Side Request Forgery)](modules/ssrf/)** - Internal network access
+8. **[File Upload Vulnerabilities](modules/file-upload/)** - Malicious file handling
+9. **[Command Injection](modules/command-injection/)** - OS command execution
+10. **[Business Logic Flaws](modules/business-logic/)** - Application workflow issues
 
 ### 📝 Reports & Templates
 
-- [Vulnerability Report Template](reports/vuln-report-template.md) - Professional format
-- [Example Report: XSS](reports/vuln-report-example.md) - Fully worked example
-- [CVSS Scoring Guide](reports/cvss-guide.md) - Severity assessment
+- [Vulnerability Report Template](https://satya-dvv.github.io/webapp-vapt-guide/reports/vuln-report-template) - Professional format
+- [Example Report: XSS](https://satya-dvv.github.io/webapp-vapt-guide/reports/vuln-report-example) - Fully worked example
+- [CVSS Scoring Guide](https://satya-dvv.github.io/webapp-vapt-guide/reports/cvss-guide) - Severity assessment
 
 ### 🧪 Practice Labs
 
-- [Lab Setup Guide](labs/README.md) - Docker configurations
-- [DVWA Exercises](labs/dvwa.md) - Damn Vulnerable Web Application
-- [OWASP Juice Shop Tasks](labs/juice-shop.md) - Modern vulnerable app
-- [PortSwigger Academy Labs](labs/portswigger.md) - Web Security Academy
-- [WebGoat Lessons](labs/webgoat.md) - Interactive security lessons
-
-### 🔧 Tools & References
-
-- [Burp Suite Cheatsheet](cheatsheets/burp-suite.md) - Features and shortcuts
-- [Payloads Collection](cheatsheets/payloads.md) - Common attack strings
-- [HTTP Headers Reference](cheatsheets/http-headers.md) - Security headers
-- [Regex Patterns](cheatsheets/regex.md) - Useful patterns for testing
+- [Lab Setup Guide](labs/setup.md) - Environment configuration
+- [DVWA Exercises](labs/dvwa/) - Damn Vulnerable Web Application
+- [Juice Shop Challenges](labs/juice-shop/) - OWASP Juice Shop
+- [Custom Scenarios](labs/custom/) - Targeted practice exercises
 
 ## 🚀 Quick Start
 
 ### Prerequisites
 
-- Basic understanding of HTTP/HTTPS protocols
-- Familiarity with web browsers and developer tools
-- Burp Suite Community Edition (free) or Professional
-- Docker (optional, for practice labs)
+- Basic understanding of web technologies (HTTP, HTML, JavaScript)
+- Familiarity with Linux command line
+- [Burp Suite Community Edition](https://portswigger.net/burp/communitydownload)
+- A vulnerable lab environment (DVWA, Juice Shop, or WebGoat)
 
-### 5-Minute Setup
+### Getting Started in 3 Steps
 
-1. **Clone this repository**:
+1. **Clone this repository**
    ```bash
    git clone https://github.com/Satya-dvv/webapp-vapt-guide.git
    cd webapp-vapt-guide
    ```
 
-2. **Set up a practice lab**:
-   ```bash
-   # Start OWASP Juice Shop
-   docker run -p 3000:3000 bkimminich/juice-shop
-   # Or DVWA
-   docker run -p 80:80 vulnerables/web-dvwa
-   ```
+2. **Set up your lab environment**
+   - Follow [Getting Started Guide](getting-started.md)
+   - Install necessary tools (Burp Suite, Firefox, etc.)
+   - Deploy a vulnerable application
 
-3. **Configure Burp Suite**:
-   - Download from [PortSwigger](https://portswigger.net/burp/communitydownload)
-   - Set browser proxy to 127.0.0.1:8080
-   - Import Burp's CA certificate
+3. **Start learning**
+   - Choose a vulnerability module
+   - Follow the detailed walkthrough
+   - Practice in your lab environment
+   - Document your findings
 
-4. **Start Learning**:
-   - Follow the [Learning Path](learning-path.md) for structured progression
-   - Or dive into any [module](modules/) that interests you
+## 📖 Recommended Learning Path
 
-## 🎯 Learning Path
+Follow this structured 2-week plan (adjust pace as needed):
 
-New to web security testing? Follow our **[2-Week Learning Path](learning-path.md)** designed to take you from zero to confident:
+### Week 1: Foundations
 
-- **Week 1**: Foundations (HTTP, XSS, SQLi, CSRF)
-- **Week 2**: Advanced topics (SSRF, Deserialization, Business Logic)
+- **Day 1-2**: Environment setup + XSS basics
+- **Day 3-4**: SQL Injection fundamentals
+- **Day 5-6**: CSRF and session management
+- **Day 7**: Practice lab exercises + review
 
-Each day includes theory, hands-on labs, and self-assessment questions.
+### Week 2: Advanced Topics
 
-## ⚖️ Ethical & Legal Notice
+- **Day 8-9**: IDOR and authentication flaws
+- **Day 10-11**: XXE and SSRF
+- **Day 12-13**: File upload and command injection
+- **Day 14**: Report writing + portfolio project
 
-**⚠️ IMPORTANT DISCLAIMER**
+📋 [View Full Learning Path →](learning-path.md)
 
-This repository is for **educational purposes only**. All techniques, tools, and methodologies described here must be used:
+## 🔧 Tools & Resources
 
-- ✅ **Only on systems you own or have explicit written permission to test**
-- ✅ **In authorized penetration testing engagements**
-- ✅ **On designated practice labs and CTF environments**
-- ❌ **Never on production systems without proper authorization**
-- ❌ **Never for malicious purposes or personal gain**
+### Essential Tools
 
-**Unauthorized access to computer systems is illegal.** Violating this can result in criminal prosecution under laws like:
+- **Burp Suite** - Primary web proxy and testing tool
+- **OWASP ZAP** - Alternative security testing tool
+- **Firefox Developer Edition** - Recommended browser
+- **Postman** - API testing
+- **curl/wget** - Command-line HTTP clients
+
+### Recommended Extensions
+
+- FoxyProxy - Proxy management
+- Wappalyzer - Technology identification
+- Cookie-Editor - Session manipulation
+- Hack-Tools - Built-in security utilities
+
+## 🛡️ Legal & Ethical Guidelines
+
+⚠️ **IMPORTANT: Legal Notice**
+
+**Only test on systems you own or have explicit written permission to test.**
+
+Unauthorized access to computer systems is illegal. Violating this can result in criminal prosecution under laws like:
 
 - Computer Fraud and Abuse Act (CFAA) - United States
 - Computer Misuse Act - United Kingdom
