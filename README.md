@@ -46,7 +46,15 @@ Whether you're a beginner taking your first steps into cybersecurity, a professi
 
 Each module contains detailed explanations, Burp Suite examples, payloads, reproduction steps, and remediation guidance:
 
-1. **[XSS (Cross-Site Scripting)](modules/xss/)** - Reflected, Stored, DOM-based
-2. **[SQL Injection](modules/sqli/)** - Classic, Blind, Error-based, Time-based
-3. **[CSRF (Cross-Site Request Forgery)](modules/csrf/)** - Token bypass, SameSite bypasses
-4. **[IDOR (Insecure Direct Object References)](modules/idor/)** - Parameter manipulation, access control flaws
+- [XSS (Cross-Site Scripting)](modules/xss/)
+- [SQL Injection (SQLi)](modules/sqli/)
+- [Command Injection / RCE](modules/command-injection/)
+- [Insecure Deserialization](modules/deserialization/)
+- [SSRF (Server-Side Request Forgery)](modules/ssrf/)
+- [Authentication Bypass](modules/auth-bypass/)
+- [File Upload Vulnerabilities](modules/file-upload/)
+- [IDOR (Insecure Direct Object References)](modules/idor/)
+- [CSRF (Cross-Site Request Forgery)](modules/csrf/)
+- [Sensitive Data Exposure](modules/data-exposure/)
+- [Security Misconfiguration](modules/misconfiguration/)
+- [Business Logic Flaws](modules/business-logic/)
