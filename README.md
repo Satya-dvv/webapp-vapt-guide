@@ -32,6 +32,10 @@ Whether you're a beginner taking your first steps into cybersecurity, a professi
 - **Career Changers**: Transitioning into cybersecurity from other fields
 - **Bug Bounty Hunters**: Quick reference for common vulnerability patterns
 
+## 🎓 Live training
+
+Want to learn this hands-on with an instructor? See the [Application & API Security Testing course syllabus](training/README.md) by [Bugfynd](https://bugfynd.com/training/): 30 days of live classes in English and Telugu. Next batch starts Monday, 7 December 2026.
+
 ## 📚 Table of Contents
 
 ### Core Documentation
